@@ -4,8 +4,8 @@
   "id": "yourname.smart-deco",
   "name": "Smart Deco",
   "version": "v1.0.0",
-  "developer": "Areoxgmd",
-  "description": "Fast deco tools.",
+  "developer": "yourname",
+  "description": "Fast, lightweight level decoration tools.",
   "settings": {
     "fill-id": { "type": "int", "name": "Square Object ID", "default": 211 },
     "bpm": { "type": "int", "name": "Song BPM", "default": 160, "min": 40, "max": 400 }
