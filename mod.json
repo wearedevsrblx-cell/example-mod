@@ -1,17 +1,13 @@
 {
-	"geode": "$GEODE_VERSION",
-	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
-	},
-	"id": "$MOD_ID",
-	"name": "$MOD_NAME",
-	"version": "$MOD_VERSION",
-	"developer": "$MOD_DEVELOPER",
-	"description": "$MOD_DESCRIPTION",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	}
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+  "id": "yourname.smart-deco",
+  "name": "Smart Deco",
+  "version": "v1.0.0",
+  "developer": "yourname",
+  "description": "Fast, lightweight level decoration tools.",
+  "settings": {
+    "fill-id": { "type": "int", "name": "Square Object ID", "default": 211 },
+    "bpm": { "type": "int", "name": "Song BPM", "default": 160, "min": 40, "max": 400 }
+  }
 }
