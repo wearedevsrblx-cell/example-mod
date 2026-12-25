@@ -22,11 +22,11 @@ static uint64_t g_seed = 1;
 static bool g_injecting = false;
 static bool g_resetting = false;
 
-static std::filesystem::path macroPath(GJGameLevel* level) {
+static std::string macroPath(GJGameLevel* level) {
     auto name = level->m_levelID.value() > 0
         ? std::to_string(level->m_levelID.value())
         : "local_" + std::string(level->m_levelName);
-    return Mod::get()->getSaveDir() / (name + ".mac");
+    return (Mod::get()->getSaveDir() / (name + ".mac")).string();
 }
 
 static void saveMacro(GJGameLevel* level) {
@@ -52,8 +52,9 @@ static State grab(PlayerObject* p) {
 
 static void apply(PlayerObject* p, State const& s) {
     if (!p) return;
-    p->m_position = { s.x, s.y };
-    p->setPosition({ s.x, s.y });
+    CCPoint pos(s.x, s.y);
+    p->m_position = pos;
+    p->setPosition(pos);
     p->m_yVelocity = s.vy;
 }
 
